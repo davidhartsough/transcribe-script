@@ -1,0 +1,7 @@
+.python-version
+*.m4a
+*.mp3
+*.ogg
+*.wav
+*.txt
+!requirements.txt
